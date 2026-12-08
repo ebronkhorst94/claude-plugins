@@ -19,25 +19,27 @@ class Question:
         return {"type": "choice", "instructions": self.instructions, "criteria": self.criteria}
 
 
-# Areas where a shallow or wrong answer is costly. Always opus, at least high effort.
+# Areas where judging or changing something wrongly is costly. Such work is always opus, at least high effort.
 HIGH_STAKES = (
-    "security reviews, audits or threat modelling, including infrastructure-as-code "
+    "security of code or infrastructure, including infrastructure-as-code "
     "(IAM, bucket and resource policies, network exposure, encryption)",
     "authentication, authorisation, secrets and credential handling",
-    "compliance, regulatory or policy work (SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS), "
-    "including drafting, reviewing or checking against a policy",
+    "compliance, regulatory or policy work (SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS)",
     "payments, ledgers and financial calculations",
     "personal data, data retention or deletion, and data migrations",
     "incident response and changes to production infrastructure",
 )
 
 GUARDRAIL = (
-    "Guardrail: a task is high-stakes if it involves any of: "
+    "Guardrail: a task is high-stakes if it requires judging, changing or deciding something in any of "
+    "these areas: "
     + "; ".join(HIGH_STAKES)
-    + ". This applies even when the task looks like simply reading, listing or reviewing files. "
-    "If a task touches one of these areas and you are unsure, treat it as high-stakes. "
-    "A task that touches none of them is not high-stakes."
+    + ". A review, audit, threat model or compliance check in these areas is high-stakes even if it "
+    "only reads files. Reading, listing or summarising files in these areas without judging their "
+    "safety, compliance or correctness is not high-stakes. If a task needs such judgement and you are "
+    "unsure, treat it as high-stakes. A task outside these areas is not high-stakes."
 )
+
 
 MODEL = Question(
     field="model",

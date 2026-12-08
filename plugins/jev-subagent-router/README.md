@@ -76,17 +76,18 @@ unchanged. The plugin never blocks your session.
 
 Some work is never routed to a cheap model or low effort. Jev is told to treat a
 task as high-stakes, and pick **opus** with at least **high** effort, when it
-involves:
+requires judging, changing or deciding something in:
 
-- security reviews, audits or threat modelling, including infrastructure-as-code
+- security of code or infrastructure, including infrastructure-as-code
 - authentication, authorisation, secrets and credentials
 - compliance, regulatory or policy work (SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS)
 - payments, ledgers and financial calculations
 - personal data, data retention or deletion, and data migrations
 - incident response and production infrastructure changes
 
-This applies even when the task looks like simply reading or reviewing files.
-The list lives in `HIGH_STAKES` in
+A review or audit in these areas counts even if it only reads files. Listing or
+summarising files there, with no judgement about their safety or correctness,
+does not. The list lives in `HIGH_STAKES` in
 [`scripts/jev_router/policy.py`](scripts/jev_router/policy.py).
 
 ## Settings
