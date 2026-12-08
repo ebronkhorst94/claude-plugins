@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# actions/checkout cannot fetch SHA-256 repositories; git clone detects the object format.
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - &checkout
+        name: Checkout
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 --no-checkout "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" .
+          git fetch --depth 1 origin "$GITHUB_REF"
+          git checkout --detach FETCH_HEAD
+      - run: pipx run ruff==0.17.6 check .
+      - run: pipx run ruff==0.17.6 format --check .
+
+  test:
+    # Python 3.9 (macOS system Python) has no builds for ubuntu-latest (26.04).
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - *checkout
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: |
+          for scripts in plugins/*/scripts; do
+            python -m unittest discover -s "$scripts" -t "$scripts" -v
+          done

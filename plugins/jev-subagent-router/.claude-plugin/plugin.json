@@ -1,0 +1,22 @@
+{
+  "name": "jev-subagent-router",
+  "version": "0.1.0",
+  "description": "Routes Claude Code subagents to haiku, sonnet or opus using TypeSafe's Jev decision model. Starts in shadow mode: logs what it would pick without changing anything.",
+  "author": {
+    "name": "Emile Bronkhorst"
+  },
+  "repository": "https://github.com/ebronkhorst94/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "subagents",
+    "model-routing",
+    "jev",
+    "cost"
+  ],
+  "network": {
+    "hosts": [
+      "api.typesafe.ai",
+      "openrouter.ai"
+    ]
+  }
+}
