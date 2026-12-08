@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/jev-header.svg" alt="Jev subagent router: 51% lower cost, 65% fewer tokens, +164 ms median latency, same 8.0 quality score" width="100%">
+</p>
+
 # jev-subagent-router
 
 Pick the right Claude model and effort level for every subagent, automatically.
@@ -11,6 +15,15 @@ Each time Claude Code launches a subagent, this plugin asks
 It starts in **shadow mode**: it logs what it would choose and changes nothing.
 Once you trust its picks, switch to **enforce mode** and it sets the subagent's
 model and effort for you.
+
+## Benchmark
+
+The numbers in the header come from 12 tasks on this repo, with Claude Opus 5.5
+as orchestrator. The benchmark compares the `subagent-driven-development` skill
+choosing subagent models against "use a subagent" with this plugin in enforce
+mode. Most of the saving comes from dispatching fewer subagents. Jev's part is
+picking the right model for each one: the judge rated its choice right-sized on
+11 of 12 tasks, against 7 of 12.
 
 ## Requirements
 
