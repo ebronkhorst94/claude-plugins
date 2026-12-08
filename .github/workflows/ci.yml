@@ -5,14 +5,20 @@ on:
     branches: [master]
   pull_request:
 
+permissions:
+  contents: read
+
 # actions/checkout cannot fetch SHA-256 repositories; git clone detects the object format.
 jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - &checkout
+        name: Checkout
+        env:
+          TOKEN: ${{ github.token }}
         run: |
-          git clone --depth 1 --no-checkout "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+          git clone --depth 1 --no-checkout "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" .
           git fetch --depth 1 origin "$GITHUB_REF"
           git checkout --detach FETCH_HEAD
       - run: pipx run ruff==0.17.6 check .
@@ -24,11 +30,7 @@ jobs:
       matrix:
         python: ["3.9", "3.13"]
     steps:
-      - name: Checkout
-        run: |
-          git clone --depth 1 --no-checkout "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
-          git fetch --depth 1 origin "$GITHUB_REF"
-          git checkout --detach FETCH_HEAD
+      - *checkout
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
