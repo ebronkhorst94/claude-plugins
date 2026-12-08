@@ -1,0 +1,16 @@
+{
+  "name": "ebronkhorst94",
+  "owner": {
+    "name": "Emile Bronkhorst"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for agentic workflows."
+  },
+  "plugins": [
+    {
+      "name": "jev-subagent-router",
+      "source": "./plugins/jev-subagent-router",
+      "description": "Routes subagents to haiku, sonnet or opus using TypeSafe's Jev decision model. Shadow mode by default."
+    }
+  ]
+}
