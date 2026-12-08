@@ -72,6 +72,23 @@ restart. Jev's picks are now applied, except when:
 If Jev is slow, unreachable or gives no usable answer, the subagent runs
 unchanged. The plugin never blocks your session.
 
+## High-stakes guardrail
+
+Some work is never routed to a cheap model or low effort. Jev is told to treat a
+task as high-stakes, and pick **opus** with at least **high** effort, when it
+involves:
+
+- security reviews, audits or threat modelling, including infrastructure-as-code
+- authentication, authorisation, secrets and credentials
+- compliance, regulatory or policy work (SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS)
+- payments, ledgers and financial calculations
+- personal data, data retention or deletion, and data migrations
+- incident response and production infrastructure changes
+
+This applies even when the task looks like simply reading or reviewing files.
+The list lives in `HIGH_STAKES` in
+[`scripts/jev_router/policy.py`](scripts/jev_router/policy.py).
+
 ## Settings
 
 All settings are environment variables. Set them in the `env` block of your
