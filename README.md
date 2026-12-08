@@ -15,6 +15,10 @@ Claude Code plugins for agentic workflows.
 |---|---|
 | [jev-subagent-router](plugins/jev-subagent-router) | Routes subagents to haiku, sonnet or opus via TypeSafe's Jev. Shadow mode by default. |
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Licence
 
 [Apache 2.0](LICENSE)
