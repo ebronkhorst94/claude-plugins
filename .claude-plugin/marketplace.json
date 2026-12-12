@@ -11,6 +11,11 @@
       "name": "jev-subagent-router",
       "source": "./plugins/jev-subagent-router",
       "description": "Routes subagents to haiku, sonnet or opus using TypeSafe's Jev decision model. Shadow mode by default."
+    },
+    {
+      "name": "java",
+      "source": "./plugins/java",
+      "description": "Describe a Spring Boot microservice and get it built: generated with the latest Boot and Java, every described feature implemented and tested."
     }
   ]
 }
