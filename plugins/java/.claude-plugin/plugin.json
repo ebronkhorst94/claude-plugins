@@ -1,0 +1,48 @@
+{
+  "name": "java",
+  "version": "0.1.0",
+  "description": "Java tooling for Claude Code. Its microservice skill builds a Spring Boot microservice from a description of what it does: generates the project with the latest Boot and Java, then implements and tests every described feature, driven by a /goal.",
+  "author": {
+    "name": "Emile Bronkhorst"
+  },
+  "repository": "https://github.com/ebronkhorst94/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "java",
+    "spring-boot",
+    "microservice",
+    "scaffold",
+    "spring-ai"
+  ],
+  "userConfig": {
+    "default_group_id": {
+      "type": "string",
+      "title": "Default group ID",
+      "description": "Maven group ID offered first for new services, e.g. com.mycompany",
+      "default": "com.example"
+    },
+    "build_tool": {
+      "type": "string",
+      "title": "Default build tool",
+      "description": "Build tool offered first for new services",
+      "options": [
+        "Maven",
+        "Gradle – Kotlin DSL",
+        "Gradle – Groovy"
+      ],
+      "default": "Maven"
+    },
+    "aws_region": {
+      "type": "string",
+      "title": "Default AWS region",
+      "description": "Region used in generated config and LocalStack setup when AWS services are chosen",
+      "default": "eu-west-1"
+    }
+  },
+  "network": {
+    "hosts": [
+      "start.spring.io",
+      "repo1.maven.org"
+    ]
+  }
+}
