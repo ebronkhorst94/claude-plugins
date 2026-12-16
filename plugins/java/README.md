@@ -11,8 +11,8 @@ Each skill has its own README covering how it works, its requirements and how to
 ## Install
 
 ```
-/plugin marketplace add ebronkhorst94/claude-plugins
-/plugin install java@ebronkhorst94
+/plugin marketplace add emileb-dev/claude-plugins
+/plugin install java@emileb-dev
 ```
 
 ## Settings
@@ -20,7 +20,7 @@ Each skill has its own README covering how it works, its requirements and how to
 Set your team's defaults once so they're pre-selected by the skills:
 
 ```
-/plugin configure java@ebronkhorst94
+/plugin configure java@emileb-dev
 ```
 
 | Setting | Default | Used for |

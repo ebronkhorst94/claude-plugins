@@ -15,8 +15,8 @@ Each skill has its own README. Planned skills have no command yet.
 ## Install
 
 ```
-/plugin marketplace add ebronkhorst94/claude-plugins
-/plugin install video@ebronkhorst94
+/plugin marketplace add emileb-dev/claude-plugins
+/plugin install video@emileb-dev
 ```
 
 Then install the tools listed under [requirements](skills/transcribe/README.md#requirements).
