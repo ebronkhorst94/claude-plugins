@@ -27,8 +27,17 @@ Then install the tools listed under [requirements](skills/transcribe/README.md#r
 plugins/video/
 ├── .claude-plugin/plugin.json
 ├── skills/<skill>/        one folder per skill, each with a README
-└── scripts/               shared by every skill
-    ├── transcribe.py      footage to transcript
-    ├── whisper_gpu.py     runs Whisper on the Mac GPU
-    └── tests/
+└── scripts/
+    ├── transcribe.py          the /video:transcribe command: each step, in order
+    ├── video_edit/            building blocks shared by every skill
+    │   ├── tools.py           checks ffmpeg and Whisper are installed
+    │   ├── footage.py         reads footage and extracts its audio
+    │   ├── whisper_cli.py     runs Whisper
+    │   ├── whisper_gpu.py     lets Whisper use the Mac GPU
+    │   ├── silence.py         drops text invented over silence
+    │   ├── sentences.py       one sentence per line
+    │   ├── transcript.py      words, lines and the saved files
+    │   ├── report.py          the summary Claude relays
+    │   └── errors.py          problems shown to the user as they are
+    └── tests/                 test files named after the modules they cover
 ```
