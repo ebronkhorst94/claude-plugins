@@ -2,9 +2,9 @@
 
 <h1>claude-plugins</h1>
 
-<a href="https://github.com/ebronkhorst94/claude-plugins/actions/workflows/ci.yml"><img src="https://github.com/ebronkhorst94/claude-plugins/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
-<a href="https://github.com/ebronkhorst94/claude-plugins/releases/latest"><img src="https://img.shields.io/github/v/release/ebronkhorst94/claude-plugins?sort=semver" alt="Latest release"></a>
-<a href="LICENSE"><img src="https://img.shields.io/github/license/ebronkhorst94/claude-plugins" alt="License"></a>
+<a href="https://github.com/emileb-dev/claude-plugins/actions/workflows/ci.yml"><img src="https://github.com/emileb-dev/claude-plugins/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+<a href="https://github.com/emileb-dev/claude-plugins/releases/latest"><img src="https://img.shields.io/github/v/release/emileb-dev/claude-plugins?sort=semver" alt="Latest release"></a>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/emileb-dev/claude-plugins" alt="License"></a>
 <a href="https://code.claude.com/docs/en/plugins/overview"><img src="https://img.shields.io/badge/Claude_Code-plugin_marketplace-D97757" alt="Claude Code plugin marketplace"></a>
 
 </div>
@@ -18,11 +18,11 @@ Claude works starts in an observe-only mode until you opt in.
 Add the marketplace once, then install any plugin from it:
 
 ```
-/plugin marketplace add ebronkhorst94/claude-plugins
-/plugin install <plugin>@ebronkhorst94
+/plugin marketplace add emileb-dev/claude-plugins
+/plugin install <plugin>@emileb-dev
 ```
 
-Pull in new versions with `/plugin marketplace update ebronkhorst94`.
+Pull in new versions with `/plugin marketplace update emileb-dev`.
 
 ## Plugins
 
@@ -48,7 +48,7 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the
 workflow, local checks and how to add a plugin.
 
 Report vulnerabilities privately through
-[GitHub security advisories](https://github.com/ebronkhorst94/claude-plugins/security/advisories/new),
+[GitHub security advisories](https://github.com/emileb-dev/claude-plugins/security/advisories/new),
 not public issues.
 
 ## Licence

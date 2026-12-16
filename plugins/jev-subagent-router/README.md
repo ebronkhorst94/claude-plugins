@@ -27,8 +27,8 @@ model and effort for you.
 In Claude Code:
 
 ```
-/plugin marketplace add ebronkhorst94/claude-plugins
-/plugin install jev-subagent-router@ebronkhorst94
+/plugin marketplace add emileb-dev/claude-plugins
+/plugin install jev-subagent-router@emileb-dev
 ```
 
 Add your key to `~/.claude/settings.json` (all projects) or
@@ -164,7 +164,7 @@ python3 -m unittest discover -s scripts -t scripts
 ## Uninstall
 
 ```
-/plugin uninstall jev-subagent-router@ebronkhorst94
+/plugin uninstall jev-subagent-router@emileb-dev
 ```
 
 Your log at `~/.claude/jev-router/` is not removed.
