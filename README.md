@@ -28,9 +28,9 @@ Pull in new versions with `/plugin marketplace update ebronkhorst94`.
 
 | Plugin | What it does | Version |
 | ------ | ------------ | ------- |
-| [jev-subagent-router](plugins/jev-subagent-router) | Picks the model (haiku, sonnet, opus) and effort level for each subagent using TypeSafe's Jev, with a guardrail that keeps security, compliance and other high-stakes work on opus. Shadow mode by default. | 0.1.0 |
-| [java](plugins/java) | Java tooling. `/java:microservice` builds a Spring Boot microservice from your description: not just `spring init`, but every described feature implemented and tested, driven by a `/goal`. | 0.1.0 |
-| [video](plugins/video) | Video editing for talking-head footage. `/video:transcribe` turns raw footage into a transcript with a time for every word, using Whisper on your own machine. | 0.1.0 |
+| [jev-subagent-router](plugins/jev-subagent-router) | Picks the model (haiku, sonnet, opus) and effort level for each subagent using TypeSafe's Jev, with a guardrail that keeps security, compliance and other high-stakes work on opus. Shadow mode by default. | 0.2.0 |
+| [java](plugins/java) | Java tooling. `/java:microservice` builds a Spring Boot microservice from your description: not just `spring init`, but every described feature implemented and tested, driven by a `/goal`. | 0.2.0 |
+| [video](plugins/video) | Video editing for talking-head footage. `/video:transcribe` turns raw footage into a transcript with a time for every word, using Whisper on your own machine. | 0.2.0 |
 
 Each plugin's README covers its requirements, settings and privacy notes.
 

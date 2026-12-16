@@ -1,6 +1,6 @@
 {
   "name": "java",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Java tooling for Claude Code. Its microservice skill builds a Spring Boot microservice from a description of what it does: generates the project with the latest Boot and Java, then implements and tests every described feature, driven by a /goal.",
   "author": {
     "name": "Emile Bronkhorst"
