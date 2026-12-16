@@ -16,6 +16,11 @@
       "name": "java",
       "source": "./plugins/java",
       "description": "Describe a Spring Boot microservice and get it built: generated with the latest Boot and Java, every described feature implemented and tested."
+    },
+    {
+      "name": "video",
+      "source": "./plugins/video",
+      "description": "Video editing for talking-head footage. First step: transcribe raw footage on your own machine with Whisper, with a time for every word."
     }
   ]
 }
